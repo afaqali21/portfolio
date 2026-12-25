@@ -1,0 +1,429 @@
+{
+  "name": "Afaq Ali",
+  "title": "Full-Stack Developer",
+  "location": "Lahore, Pakistan",
+  "email": "syedafaqali80@gmail.com",
+  "phone": "+92 324 2723039",
+  "linkedin": "https://www.linkedin.com/in/afaq-ali-89555b21b",
+  "github": "https://github.com/afaqali21",
+  "cv": "/Afaq-Ali-CV.pdf",
+  "intro": "I'm Afaq. I build the web you click on.",
+  "introText": "Full-stack developer in Lahore, Pakistan. I turn Figma designs into fast, responsive websites in React, Next.js and WordPress, and build the backend behind them: APIs in Express and PHP, PostgreSQL databases on Neon, and email with Resend.",
+  "stack": [
+    "react",
+    "next.js",
+    "wordpress",
+    "php",
+    "express",
+    "postgresql",
+    "neon",
+    "rest apis",
+    "auth",
+    "resend"
+  ],
+  "stats": [
+    {
+      "value": "4+",
+      "label": "years, since Oct 2022"
+    },
+    {
+      "value": "20",
+      "label": "websites shipped"
+    },
+    {
+      "value": "10",
+      "label": "in React & Next.js"
+    },
+    {
+      "value": "8",
+      "label": "in WordPress"
+    },
+    {
+      "value": "2",
+      "label": "in PHP"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Full-Stack Developer",
+      "company": "Fiveloop",
+      "dates": "Dec 2024 – Present",
+      "current": true,
+      "tech": "React.js & Next.js",
+      "description": "Figma designs to pixel-perfect pages, reusable components, REST API integration and performance across devices."
+    },
+    {
+      "role": "WordPress Developer",
+      "company": "Global Marketing Firm",
+      "dates": "Oct 2022 – Nov 2024",
+      "description": "Business websites with custom themes and plugins, Elementor and Divi, on-page SEO, speed and cross-browser fixes."
+    },
+    {
+      "role": "BS Computer Science",
+      "company": "KFUIET",
+      "dates": "2018 – 2022"
+    }
+  ],
+  "projects": [
+    {
+      "name": "TeamFlow",
+      "category": "app",
+      "categoryLabel": "Web app (full stack)",
+      "url": "https://teamflow.globalmarketingfirm.co.uk",
+      "image": "/shots/teamflow.jpg",
+      "whatIDid": [
+        "Team workspace app",
+        "Frontend",
+        "Backend",
+        "Authentication",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "name": "Fiveloop",
+      "category": "react",
+      "categoryLabel": "React / Next.js",
+      "url": "https://thefiveloop.com",
+      "image": "/shots/fiveloop.jpg",
+      "whatIDid": [
+        "Complete website",
+        "UI development",
+        "Basic SEO"
+      ]
+    },
+    {
+      "name": "Brain Bytes",
+      "category": "react",
+      "categoryLabel": "React / Next.js",
+      "url": "https://brain-bytes.co.uk",
+      "image": "/shots/brain-bytes.jpg",
+      "whatIDid": [
+        "Complete website",
+        "Basic SEO"
+      ]
+    },
+    {
+      "name": "Arch Brix",
+      "category": "react",
+      "categoryLabel": "React / Next.js",
+      "url": "https://archbrix.com",
+      "image": "/shots/arch-brix.jpg",
+      "whatIDid": [
+        "Website development",
+        "Basic SEO"
+      ]
+    },
+    {
+      "name": "Rico Built",
+      "category": "react",
+      "categoryLabel": "React / Next.js",
+      "url": "https://ricobuilt.co.uk",
+      "image": "/shots/rico-built.jpg",
+      "whatIDid": [
+        "Website development",
+        "Basic SEO"
+      ]
+    },
+    {
+      "name": "Minz Property",
+      "category": "react",
+      "categoryLabel": "React / Next.js",
+      "url": "https://minzproperty.com",
+      "image": "/shots/minz-property.jpg",
+      "whatIDid": [
+        "Website development",
+        "Basic SEO"
+      ]
+    },
+    {
+      "name": "Ayoub Welfare",
+      "category": "react",
+      "categoryLabel": "React / Next.js",
+      "url": "https://ayoubwelfare.org",
+      "image": "/shots/ayoub-welfare.jpg",
+      "whatIDid": [
+        "Website development",
+        "Donation form",
+        "Admin login",
+        "Donations dashboard",
+        "Basic SEO"
+      ]
+    },
+    {
+      "name": "Portion Track",
+      "category": "react",
+      "categoryLabel": "React / Next.js",
+      "url": "https://portiontrack.com",
+      "image": "/shots/portion-track.jpg",
+      "whatIDid": [
+        "Website redesign",
+        "Basic SEO"
+      ]
+    },
+    {
+      "name": "Crystalwipe",
+      "category": "react",
+      "categoryLabel": "React / Next.js",
+      "url": "https://crystalwipe.co.uk",
+      "image": "/shots/crystalwipe.jpg",
+      "whatIDid": [
+        "Complete website",
+        "Basic SEO"
+      ]
+    },
+    {
+      "name": "Precious Flux",
+      "category": "react",
+      "categoryLabel": "React / Next.js",
+      "url": "https://preciousflux.com",
+      "image": "/shots/precious-flux.jpg",
+      "whatIDid": [
+        "Complete website",
+        "Basic SEO"
+      ]
+    },
+    {
+      "name": "Global Marketing Firm",
+      "category": "wp",
+      "categoryLabel": "WordPress",
+      "url": "https://globalmarketingfirm.co.uk",
+      "image": "/shots/global-marketing-firm.jpg",
+      "whatIDid": [
+        "Website redesign",
+        "Development",
+        "Get a Quote form",
+        "SEO"
+      ]
+    },
+    {
+      "name": "B2b-Solutions",
+      "category": "wp",
+      "categoryLabel": "WordPress",
+      "url": "https://b2b-solutions.pk",
+      "image": "/shots/b2b-solutions.jpg",
+      "whatIDid": [
+        "Complete website",
+        "SEO"
+      ]
+    },
+    {
+      "name": "Tgtyres",
+      "category": "wp",
+      "categoryLabel": "WordPress",
+      "url": "https://tgtyres.co.uk",
+      "image": "/shots/tgtyres.jpg",
+      "whatIDid": [
+        "Complete website",
+        "SEO"
+      ]
+    },
+    {
+      "name": "Muallim Academy",
+      "category": "react",
+      "categoryLabel": "React / Next.js",
+      "url": "https://muallimacademy.org",
+      "image": "/shots/muallim-academy.jpg",
+      "whatIDid": [
+        "Original build",
+        "Website redesign",
+        "Basic SEO"
+      ]
+    },
+    {
+      "name": "Ducane Dry Cleaners",
+      "category": "wp",
+      "categoryLabel": "WordPress",
+      "url": "https://ducanedrycleaners.uk",
+      "image": "/shots/ducane-dry-cleaners.jpg",
+      "whatIDid": [
+        "Website redesign",
+        "Quote form",
+        "Basic SEO"
+      ]
+    },
+    {
+      "name": "PCO GO",
+      "category": "wp",
+      "categoryLabel": "WordPress",
+      "url": "https://pcogo.co.uk",
+      "image": "/shots/pco-go.jpg",
+      "whatIDid": [
+        "Website development",
+        "Basic SEO"
+      ]
+    },
+    {
+      "name": "Autism Mosque",
+      "category": "wp",
+      "categoryLabel": "WordPress",
+      "url": "https://autismmosque.org",
+      "image": "/shots/autism-mosque.jpg",
+      "whatIDid": [
+        "Website development",
+        "Basic SEO"
+      ]
+    },
+    {
+      "name": "MKM Global Cleaning",
+      "category": "wp",
+      "categoryLabel": "WordPress",
+      "url": "https://mkm-globalcleaning.com",
+      "image": "/shots/mkm-global-cleaning.jpg",
+      "whatIDid": [
+        "Website redesign",
+        "UI/UX improvements",
+        "Basic SEO"
+      ]
+    },
+    {
+      "name": "Guard Force Security",
+      "category": "wp",
+      "categoryLabel": "WordPress",
+      "url": "https://guardforce-security.com",
+      "image": "/shots/guard-force-security.jpg",
+      "whatIDid": [
+        "UI/UX redesign",
+        "Basic SEO"
+      ]
+    },
+    {
+      "name": "Minicabs",
+      "category": "php",
+      "categoryLabel": "PHP",
+      "url": "https://minicabs.co.uk",
+      "image": "/shots/minicabs.jpg",
+      "whatIDid": [
+        "Booking engine",
+        "Full UI development",
+        "Basic SEO"
+      ]
+    },
+    {
+      "name": "Ducane Richmond",
+      "category": "php",
+      "categoryLabel": "PHP",
+      "url": "https://ducanerichmond.co.uk",
+      "image": "/shots/ducane-richmond.jpg",
+      "whatIDid": [
+        "Quote form",
+        "Site improvements",
+        "Basic SEO"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "title": "New websites",
+      "text": "Fast, responsive business websites built from your Figma design or from scratch.",
+      "tech": "react · next.js"
+    },
+    {
+      "title": "WordPress websites",
+      "text": "Easy-to-edit WordPress sites your team can update without a developer.",
+      "tech": "wordpress · php"
+    },
+    {
+      "title": "Website redesign",
+      "text": "A fresh, modern look for an old site, with better speed and a cleaner layout.",
+      "tech": "ui · ux · responsive"
+    },
+    {
+      "title": "Web apps & dashboards",
+      "text": "Full-stack apps with login, admin panels and a database, like TeamFlow.",
+      "tech": "express · postgresql · auth"
+    },
+    {
+      "title": "Booking & quote forms",
+      "text": "Forms that capture bookings, quotes and donations and email them to you.",
+      "tech": "php · apis · resend"
+    },
+    {
+      "title": "Basic SEO",
+      "text": "Meta titles, descriptions and clean structure so Google can find your site.",
+      "tech": "on-page seo"
+    }
+  ],
+  "caseStudies": [
+    {
+      "name": "Minicabs",
+      "kind": "Booking engine · PHP",
+      "url": "https://minicabs.co.uk",
+      "image": "/shots/minicabs.jpg",
+      "need": "A London minicab company needed customers to get a quote and book a journey online, without phoning in.",
+      "built": [
+        "The booking engine behind the quote and booking form",
+        "The full user interface, page by page",
+        "Built in PHP, with Bootstrap for the layout"
+      ],
+      "result": "The booking form works smoothly and the business now gets steady enquiries through the website.",
+      "stack": [
+        "PHP",
+        "Bootstrap",
+        "Booking engine",
+        "UI development"
+      ]
+    },
+    {
+      "name": "TeamFlow",
+      "kind": "Full-stack web app",
+      "url": "https://teamflow.globalmarketingfirm.co.uk",
+      "image": "/shots/teamflow.jpg",
+      "need": "Global Marketing Firm wanted one private place for its team to run projects, chat and track tasks, like Basecamp but their own.",
+      "built": [
+        "Dashboard, projects, tasks, chat and file sharing",
+        "Authentication: secure sign-in and admin-managed team accounts",
+        "The backend and database, as well as the frontend"
+      ],
+      "result": "The team uses TeamFlow every day to manage its work. It is live and in use today.",
+      "stack": [
+        "Frontend",
+        "Backend",
+        "Authentication",
+        "PostgreSQL",
+        "Vercel"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "quote": "Afaq built a really great website for us. I loved the design.",
+      "name": "Asad",
+      "role": "CEO, Fiveloop"
+    },
+    {
+      "quote": "We're really enjoying using TeamFlow every day. It's a very good web app.",
+      "name": "Rizwan",
+      "role": "Manager, Global Marketing Firm · TeamFlow"
+    },
+    {
+      "quote": "The design is great, and the website works really well.",
+      "name": "Zeeshan",
+      "role": "CEO, Global Marketing Firm"
+    },
+    {
+      "quote": "Afaq made a really good website for us. Very well built.",
+      "name": "Fahad",
+      "role": "Manager, B2B Solutions"
+    },
+    {
+      "quote": "Afaq redesigned our website, and the new quote form works really well. Customers can now send their requests easily.",
+      "name": "Shuja",
+      "role": "CEO, Ducane Dry Cleaners"
+    },
+    {
+      "quote": "The Minicabs website is very well made, and the booking form works perfectly. We are getting good enquiries through it.",
+      "name": "Zeeshan",
+      "role": "CEO, Global Marketing Firm · Minicabs"
+    },
+    {
+      "quote": "Afaq redesigned the Portion Track website for us. The new design looks clean and modern, and he was easy to work with.",
+      "name": "Amy Nova",
+      "role": "CEO, Portion Track"
+    },
+    {
+      "quote": "Afaq built a really good website for Guard Force Security. He also designed our newsletters and added our services to the site.",
+      "name": "Mike Iqbal",
+      "role": "CEO, Guard Force Security"
+    }
+  ]
+}
